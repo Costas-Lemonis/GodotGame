@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://dgd57841aong1" path="res://Scripts/hiding_spot.gd" id="1_ao2br"]
 [ext_resource type="Texture2D" uid="uid://c1juivme6rx5s" path="res://Sprites/hide1.png" id="2_ku0ps"]
+[ext_resource type="AudioStream" uid="uid://c2ubluwtge8ke" path="res://Sounds/pickup.mp3" id="3_tprcw"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ao2br"]
 size = Vector2(230, 336.5)
@@ -22,3 +23,7 @@ shape = SubResource("RectangleShape2D_ao2br")
 
 [node name="ExitPosition" type="Marker2D" parent="." unique_id=560928880]
 position = Vector2(1, 0)
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=2118972154]
+stream = ExtResource("3_tprcw")
+bus = &"SFX"

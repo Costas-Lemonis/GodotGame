@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bsa7n38eqr1lb" path="res://Scripts/object_id.gd" id="1_t5wkb"]
 [ext_resource type="Texture2D" uid="uid://cbd157ftw8bq2" path="res://Sprites/Paintings/paint3.png" id="1_vskfb"]
+[ext_resource type="AudioStream" uid="uid://c2ubluwtge8ke" path="res://Sounds/pickup.mp3" id="3_qii2d"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_snp7k"]
 size = Vector2(413, 504)
@@ -18,3 +19,7 @@ texture = ExtResource("1_vskfb")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=587061809]
 position = Vector2(-0.5, -265)
 shape = SubResource("RectangleShape2D_snp7k")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1928399832]
+stream = ExtResource("3_qii2d")
+bus = &"SFX"

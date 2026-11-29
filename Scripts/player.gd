@@ -1,7 +1,7 @@
 
 extends CharacterBody2D
 
-const SPEED = 300.0
+const SPEED = 200.0
 const JUMP_VELOCITY = -400.0
 
 # Battery settings
@@ -26,6 +26,9 @@ var inventory_items: Array[String] = []
 # Hiding
 var is_hidden = false
 var current_hiding_spot: Area2D = null
+
+# Die
+var is_dead = false
 
 @onready var flashlight_pivot = $FlashlightPivot
 @onready var flashlight = $FlashlightPivot/Flashlight
@@ -390,3 +393,32 @@ func exit_hiding() -> void:
 	is_hidden = false
 
 	print("Player exited hiding spot!")
+	
+	# Die interaction
+func die() -> void:
+
+	if is_dead:
+		return
+
+	is_dead = true
+
+	print("PLAYER DIED!")
+
+	velocity = Vector2.ZERO
+
+	# Turn off flashlight
+	set_flashlight_active(false)
+
+	# Stop player
+	set_process(false)
+	set_physics_process(false)
+	set_process_unhandled_input(false)
+
+	# Show Game Over screen
+	var game_over_ui = get_tree().get_first_node_in_group("game_over_ui")
+
+	if game_over_ui:
+		game_over_ui.show_game_over()
+
+	# Pause game
+	get_tree().paused = true

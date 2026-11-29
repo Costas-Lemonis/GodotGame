@@ -1,0 +1,52 @@
+[gd_scene format=3 uid="uid://d32emym5hegiw"]
+
+[ext_resource type="Script" uid="uid://cbnk6uf1bm6yv" path="res://Scripts/gameover_ui.gd" id="1_5oaki"]
+[ext_resource type="FontFile" uid="uid://4cutukr3jbq7" path="res://Font/LTRemark-Bold.otf" id="2_p1mel"]
+[ext_resource type="FontFile" uid="uid://d3qav01aq3ru6" path="res://Font/LTRemark-Regular.otf" id="3_u5uhc"]
+
+[node name="GameOverUI" type="CanvasLayer" unique_id=1278448346]
+script = ExtResource("1_5oaki")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1734704725]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.1749846, 0.17498463, 0.1749846, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="ColorRect" unique_id=1203850367]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 22
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="ColorRect/VBoxContainer" unique_id=2079654928]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_p1mel")
+theme_override_font_sizes/font_size = 36
+text = "GAME OVER"
+horizontal_alignment = 1
+
+[node name="MessageLabel" type="Label" parent="ColorRect/VBoxContainer" unique_id=681402155]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_u5uhc")
+theme_override_font_sizes/font_size = 26
+text = "The ghost caught you!"
+horizontal_alignment = 1
+
+[node name="RestartButton" type="Button" parent="ColorRect/VBoxContainer" unique_id=2031667383]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_u5uhc")
+theme_override_font_sizes/font_size = 26
+text = "Restart"
+
+[node name="MainMenuButton" type="Button" parent="ColorRect/VBoxContainer" unique_id=160661239]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_u5uhc")
+theme_override_font_sizes/font_size = 26
+text = "Main Menu"

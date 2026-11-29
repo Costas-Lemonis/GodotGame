@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://c5wlevqmg2u2x"]
+
+[ext_resource type="AudioStream" uid="uid://dscvoag4cioof" path="res://Sounds/ambient.mp3" id="1_fbmny"]
+
+[node name="Music" type="AudioStreamPlayer2D" unique_id=1203160384]
+stream = ExtResource("1_fbmny")
+autoplay = true
+bus = &"Music"

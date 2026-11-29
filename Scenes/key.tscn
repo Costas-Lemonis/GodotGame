@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://cd2lt5m86pca"]
 
 [ext_resource type="Script" uid="uid://bsa7n38eqr1lb" path="res://Scripts/object_id.gd" id="1_ut0wq"]
+[ext_resource type="AudioStream" uid="uid://c2ubluwtge8ke" path="res://Sounds/pickup.mp3" id="2_udxw8"]
 
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_brn0f"]
 
@@ -18,3 +19,7 @@ texture = SubResource("PlaceholderTexture2D_brn0f")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=222025422]
 shape = SubResource("RectangleShape2D_snp7k")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1314399742]
+stream = ExtResource("2_udxw8")
+bus = &"SFX"

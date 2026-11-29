@@ -21,7 +21,6 @@
 [ext_resource type="Texture2D" uid="uid://4fj2slf1613g" path="res://Sprites/Lights/test.png" id="13_nb51f"]
 [ext_resource type="PackedScene" uid="uid://6w71ce5loifq" path="res://Scenes/statue_spot.tscn" id="14_bu0y5"]
 [ext_resource type="Texture2D" uid="uid://cd1ka3bm0uebp" path="res://Sprites/Dino/dino3.png" id="14_lmoi6"]
-[ext_resource type="Texture2D" uid="uid://dldgtsff4a2n3" path="res://Sprites/Lights/Untitled.png" id="14_nnt18"]
 [ext_resource type="Texture2D" uid="uid://b32inxgnwh4yc" path="res://Sprites/Background/reception.png" id="14_vs120"]
 [ext_resource type="Texture2D" uid="uid://6nckmeuj74p2" path="res://Sprites/Dino/dino4.png" id="15_6uxt2"]
 [ext_resource type="Texture2D" uid="uid://8oxctnw2fr3d" path="res://Sprites/Dino/dino2.png" id="15_ym3tv"]
@@ -45,6 +44,7 @@
 [ext_resource type="Texture2D" uid="uid://dm8j7i04qseok" path="res://Sprites/Dino/dino6.png" id="38_6uxt2"]
 [ext_resource type="Texture2D" uid="uid://c2gspwfqy7jpb" path="res://Sprites/Dino/dino7.png" id="38_ym3tv"]
 [ext_resource type="PackedScene" uid="uid://fcbsgc3ts6h0" path="res://Scenes/night_manager.tscn" id="41_f3c8l"]
+[ext_resource type="PackedScene" uid="uid://d32emym5hegiw" path="res://Scenes/canvas_layer.tscn" id="45_32sfa"]
 [ext_resource type="Texture2D" uid="uid://b1uya3g8ig6qr" path="res://Sprites/ticketsbooth.png" id="46_v2cs8"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_qxrlw"]
@@ -86,6 +86,14 @@ shape = SubResource("RectangleShape2D_snp7k")
 position = Vector2(3791, -4682)
 rotation = 1.5707964
 shape = SubResource("RectangleShape2D_snp7k")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1007177285]
+visible = false
+offset_left = -4119.0
+offset_top = -2646.0
+offset_right = 9054.0
+offset_bottom = 3138.0
+color = Color(0, 0, 0, 1)
 
 [node name="Backgrounds" type="Node2D" parent="." unique_id=1709326368]
 
@@ -260,13 +268,6 @@ position = Vector2(2570, 1511)
 [node name="HidingSpot" parent="Backgrounds/HideSpots" unique_id=877855863 instance=ExtResource("11_o5yvi")]
 position = Vector2(-623, -22)
 
-[node name="PaintingSpot" parent="." unique_id=719451190 instance=ExtResource("24_bu0y5")]
-position = Vector2(927, 522)
-scale = Vector2(0.8, 0.8)
-
-[node name="Generator" parent="." unique_id=588941290 instance=ExtResource("8_h4fw4")]
-position = Vector2(2054, 1525)
-
 [node name="Player" parent="." unique_id=611360004 instance=ExtResource("1_ebmjs")]
 position = Vector2(-1094, 756)
 
@@ -275,64 +276,156 @@ position = Vector2(-16, -335)
 zoom = Vector2(0.93, 0.93)
 position_smoothing_enabled = true
 
+[node name="PaintingSpot" parent="." unique_id=719451190 instance=ExtResource("24_bu0y5")]
+position = Vector2(927, 522)
+scale = Vector2(0.8, 0.8)
+
+[node name="Generator" parent="." unique_id=588941290 instance=ExtResource("8_h4fw4")]
+position = Vector2(2054, 1525)
+
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=824521310]
-position = Vector2(124, 196)
-color = Color(0.122984864, 0.12298489, 0.12298482, 1)
+scale = Vector2(5, 5)
+color = Color(0.07762889, 0.0776288, 0.07762881, 1)
 
-[node name="Enemy" parent="." unique_id=600543685 node_paths=PackedStringArray("left_point", "right_point") instance=ExtResource("3_wrm1d")]
-position = Vector2(3631, -134)
-left_point = NodePath("../PatrolPoints/LeftPoint")
-right_point = NodePath("../PatrolPoints/RightPoint")
+[node name="Enemies" type="Node2D" parent="." unique_id=1938670519]
 
-[node name="Battery" parent="." unique_id=443200178 instance=ExtResource("4_3dryh")]
-position = Vector2(1671, 579)
+[node name="PatrolPoints" type="Node2D" parent="Enemies" unique_id=783092841]
 
-[node name="Key_Basement" parent="." unique_id=1172855448 instance=ExtResource("7_v158k")]
-position = Vector2(2842, -125)
-key_id = "key_basement"
+[node name="Enemy1" type="Node2D" parent="Enemies/PatrolPoints" unique_id=1228162728]
 
-[node name="Key_2Floor" parent="." unique_id=392704836 instance=ExtResource("7_v158k")]
-position = Vector2(-789, 642)
-key_id = "key_2floor"
-
-[node name="Fuse" parent="." unique_id=98969771 instance=ExtResource("9_ldgsr")]
-position = Vector2(1442, 621)
-
-[node name="PatrolPoints" type="Node2D" parent="." unique_id=783092841]
-
-[node name="LeftPoint" type="Marker2D" parent="PatrolPoints" unique_id=766242170]
+[node name="LeftPoint" type="Marker2D" parent="Enemies/PatrolPoints/Enemy1" unique_id=766242170]
 position = Vector2(-1219, 0)
 
-[node name="RightPoint" type="Marker2D" parent="PatrolPoints" unique_id=1205268343]
+[node name="RightPoint" type="Marker2D" parent="Enemies/PatrolPoints/Enemy1" unique_id=1205268343]
 position = Vector2(3836, 0)
+
+[node name="Enemy2" type="Node2D" parent="Enemies/PatrolPoints" unique_id=1371897240]
+
+[node name="LeftPoint" type="Marker2D" parent="Enemies/PatrolPoints/Enemy2" unique_id=1558045072]
+position = Vector2(-116, 725)
+
+[node name="RightPoint" type="Marker2D" parent="Enemies/PatrolPoints/Enemy2" unique_id=259029187]
+position = Vector2(7370, 693)
+
+[node name="Enemy3" type="Node2D" parent="Enemies/PatrolPoints" unique_id=580816431]
+
+[node name="LeftPoint" type="Marker2D" parent="Enemies/PatrolPoints/Enemy3" unique_id=927681309]
+position = Vector2(1754, 1532)
+
+[node name="RightPoint" type="Marker2D" parent="Enemies/PatrolPoints/Enemy3" unique_id=356034583]
+position = Vector2(3095, 1546)
+
+[node name="Enemy1" parent="Enemies" unique_id=600543685 node_paths=PackedStringArray("left_point", "right_point") instance=ExtResource("3_wrm1d")]
+position = Vector2(3660, -108)
+left_point = NodePath("../PatrolPoints/Enemy1/LeftPoint")
+right_point = NodePath("../PatrolPoints/Enemy1/RightPoint")
+
+[node name="Enemy2" parent="Enemies" unique_id=716845960 node_paths=PackedStringArray("left_point", "right_point") instance=ExtResource("3_wrm1d")]
+position = Vector2(2077, 654)
+left_point = NodePath("../PatrolPoints/Enemy2/LeftPoint")
+right_point = NodePath("../PatrolPoints/Enemy2/RightPoint")
+
+[node name="Enemy3" parent="Enemies" unique_id=1579066803 node_paths=PackedStringArray("left_point", "right_point") instance=ExtResource("3_wrm1d")]
+position = Vector2(1958, 1460)
+left_point = NodePath("../PatrolPoints/Enemy3/LeftPoint")
+right_point = NodePath("../PatrolPoints/Enemy3/RightPoint")
 
 [node name="Lights" type="Node2D" parent="." unique_id=1093290113]
 
 [node name="PointLight2D3" type="PointLight2D" parent="Lights" unique_id=1567305650 groups=["generator_lights"]]
 position = Vector2(285.125, 101.375)
+energy = 1.25
 texture = ExtResource("13_nb51f")
 texture_scale = 1.25
 
 [node name="PointLight2D4" type="PointLight2D" parent="Lights" unique_id=381533968 groups=["generator_lights"]]
 position = Vector2(905.125, 116.375)
+energy = 1.25
 texture = ExtResource("13_nb51f")
 texture_scale = 1.25
 
 [node name="PointLight2D5" type="PointLight2D" parent="Lights" unique_id=1845550856 groups=["generator_lights"]]
 position = Vector2(1470.125, 97.375)
+energy = 1.25
 texture = ExtResource("13_nb51f")
 texture_scale = 1.25
 
 [node name="PointLight2D" type="PointLight2D" parent="Lights" unique_id=1332840731 groups=["generator_lights"]]
 position = Vector2(2065, 914)
-energy = 2.0
+energy = 1.25
 texture = ExtResource("13_nb51f")
 texture_scale = 1.25
 
 [node name="PointLight2D2" type="PointLight2D" parent="Lights" unique_id=923368818 groups=["generator_lights"]]
 position = Vector2(2713, 995)
-energy = 2.0
-texture = ExtResource("14_nnt18")
+energy = 1.25
+texture = ExtResource("13_nb51f")
+
+[node name="PointLight2D6" type="PointLight2D" parent="Lights" unique_id=1343671338 groups=["generator_lights"]]
+position = Vector2(-596, -590)
+energy = 1.25
+texture = ExtResource("13_nb51f")
+texture_scale = 1.25
+
+[node name="PointLight2D7" type="PointLight2D" parent="Lights" unique_id=134051266 groups=["generator_lights"]]
+position = Vector2(1234, -628)
+energy = 1.25
+texture = ExtResource("13_nb51f")
+texture_scale = 1.25
+
+[node name="PointLight2D8" type="PointLight2D" parent="Lights" unique_id=253845045 groups=["generator_lights"]]
+position = Vector2(3514, -588)
+energy = 1.25
+texture = ExtResource("13_nb51f")
+texture_scale = 1.25
+
+[node name="PointLight2D9" type="PointLight2D" parent="Lights" unique_id=1065672370 groups=["generator_lights"]]
+position = Vector2(2856, -615)
+energy = 1.25
+texture = ExtResource("13_nb51f")
+texture_scale = 1.25
+
+[node name="PointLight2D10" type="PointLight2D" parent="Lights" unique_id=800766487 groups=["generator_lights"]]
+position = Vector2(2000, -643)
+energy = 1.25
+texture = ExtResource("13_nb51f")
+texture_scale = 1.25
+
+[node name="PointLight2D11" type="PointLight2D" parent="Lights" unique_id=1428887905 groups=["generator_lights"]]
+position = Vector2(2180, 101)
+energy = 1.25
+texture = ExtResource("13_nb51f")
+texture_scale = 1.25
+
+[node name="PointLight2D12" type="PointLight2D" parent="Lights" unique_id=1126425241 groups=["generator_lights"]]
+position = Vector2(2824, 101)
+energy = 1.25
+texture = ExtResource("13_nb51f")
+texture_scale = 1.25
+
+[node name="PointLight2D13" type="PointLight2D" parent="Lights" unique_id=2125506485 groups=["generator_lights"]]
+position = Vector2(3497, 96)
+energy = 1.25
+texture = ExtResource("13_nb51f")
+texture_scale = 1.25
+
+[node name="PointLight2D14" type="PointLight2D" parent="Lights" unique_id=1702607884 groups=["generator_lights"]]
+position = Vector2(5253, 149)
+energy = 1.25
+texture = ExtResource("13_nb51f")
+texture_scale = 1.25
+
+[node name="PointLight2D15" type="PointLight2D" parent="Lights" unique_id=1466935882 groups=["generator_lights"]]
+position = Vector2(6042, 161)
+energy = 1.25
+texture = ExtResource("13_nb51f")
+texture_scale = 1.25
+
+[node name="PointLight2D16" type="PointLight2D" parent="Lights" unique_id=1246177981 groups=["generator_lights"]]
+position = Vector2(6917, 101)
+energy = 1.25
+texture = ExtResource("13_nb51f")
+texture_scale = 1.25
 
 [node name="Forgrounds" type="Node2D" parent="." unique_id=1394450087]
 
@@ -443,8 +536,27 @@ texture = ExtResource("31_8m3t6")
 position = Vector2(-7132, -958)
 texture = ExtResource("30_mucmn")
 
+[node name="GameOverUI" parent="." unique_id=1278448346 instance=ExtResource("45_32sfa")]
+visible = false
+
 [node name="IntroCanvas" parent="." unique_id=1238119374 instance=ExtResource("1_bwj6o")]
 layer = 10
 
 [node name="PauseMenu" parent="." unique_id=434757824 instance=ExtResource("2_qxrlw")]
 visible = false
+
+[node name="InteractiveObjects" type="Node2D" parent="." unique_id=609217442]
+
+[node name="Battery" parent="InteractiveObjects" unique_id=443200178 instance=ExtResource("4_3dryh")]
+position = Vector2(-525, 579)
+
+[node name="Key_Basement" parent="InteractiveObjects" unique_id=1172855448 instance=ExtResource("7_v158k")]
+position = Vector2(2842, -125)
+key_id = "key_basement"
+
+[node name="Key_2Floor" parent="InteractiveObjects" unique_id=392704836 instance=ExtResource("7_v158k")]
+position = Vector2(-789, 642)
+key_id = "key_2floor"
+
+[node name="Fuse" parent="InteractiveObjects" unique_id=98969771 instance=ExtResource("9_ldgsr")]
+position = Vector2(1442, 621)
