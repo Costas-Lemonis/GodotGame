@@ -7,8 +7,11 @@ const JUMP_VELOCITY = -400.0
 # Battery settings
 const MAX_BATTERY = 100.0
 const BATTERY_DRAIN = 2.0
+const BATTERY_RECHARGE_AMOUNT = 30.0
 
 var battery = MAX_BATTERY
+var battery_count: int = 0
+
 var frozen_enemies: Array[Node2D] = []
 
 # Keys
@@ -72,6 +75,7 @@ func _process(delta: float) -> void:
 
 
 func _unhandled_input(event: InputEvent) -> void:
+
 	# Toggle flashlight
 	if event.is_action_pressed("flashlight") and not is_hidden:
 		if flashlight.visible:
@@ -86,8 +90,13 @@ func _unhandled_input(event: InputEvent) -> void:
 		else:
 			interact_with_nearest()
 
+	# Use battery with B
+	if event.is_action_pressed("use_battery") and not is_hidden:
+		use_battery()
+
 
 func _physics_process(delta: float) -> void:
+
 	# Stop movement while hiding
 	if is_hidden:
 		velocity = Vector2.ZERO
@@ -143,12 +152,31 @@ func _on_detection_area_body_exited(body: Node2D) -> void:
 
 
 # -------------------------
-# BATTERY
+# BATTERY SYSTEM
 # -------------------------
 
 func recharge_battery(amount: float) -> void:
 	battery = minf(battery + amount, MAX_BATTERY)
 	battery_bar.value = battery
+
+
+func use_battery() -> void:
+
+	if battery_count <= 0:
+		print("No batteries available!")
+		return
+
+	if battery >= MAX_BATTERY:
+		print("Battery is already full!")
+		return
+
+	# Consume one battery
+	remove_inventory_item("battery")
+
+	# Recharge flashlight
+	recharge_battery(BATTERY_RECHARGE_AMOUNT)
+
+	print("Battery recharged! Current battery: ", battery)
 
 
 # -------------------------
@@ -217,12 +245,28 @@ func update_interaction_prompt() -> void:
 # -------------------------
 
 func add_inventory_item(item_id: String) -> void:
+
+	# Batteries can stack
+	if item_id == "battery":
+		battery_count += 1
+		update_inventory()
+		return
+
 	if item_id not in inventory_items:
 		inventory_items.append(item_id)
 		update_inventory()
 
 
 func remove_inventory_item(item_id: String) -> void:
+
+	# Remove one battery
+	if item_id == "battery":
+		if battery_count > 0:
+			battery_count -= 1
+
+		update_inventory()
+		return
+
 	if item_id in inventory_items:
 		inventory_items.erase(item_id)
 
@@ -233,9 +277,18 @@ func remove_inventory_item(item_id: String) -> void:
 
 
 func update_inventory() -> void:
+
 	for child in items_container.get_children():
 		child.queue_free()
 
+	# Show batteries
+	if battery_count > 0:
+		var battery_label = Label.new()
+		battery_label.text = "Battery x" + str(battery_count)
+		battery_label.add_theme_font_size_override("font_size", 18)
+		items_container.add_child(battery_label)
+
+	# Show other items
 	for item_id in inventory_items:
 		var item_label = Label.new()
 
@@ -247,17 +300,27 @@ func update_inventory() -> void:
 
 func get_item_name(item_id: String) -> String:
 	match item_id:
-		"red_key":
-			return "Red Key"
 
-		"blue_key":
-			return "Blue Key"
+		"key_basement":
+			return "Basement Key"
+
+		"key_2floor":
+			return "2nd Floor Key"
 
 		"green_key":
 			return "Green Key"
 
 		"fuse":
 			return "Fuse"
+
+		"painting":
+			return "Painting"
+
+		"statue":
+			return "Statue"
+
+		"battery":
+			return "Battery"
 
 		_:
 			return item_id

@@ -21,4 +21,4 @@ shape = SubResource("RectangleShape2D_ao2br")
 [node name="HidePosition" type="Marker2D" parent="." unique_id=1079883541]
 
 [node name="ExitPosition" type="Marker2D" parent="." unique_id=560928880]
-position = Vector2(-141, 0)
+position = Vector2(1, 0)

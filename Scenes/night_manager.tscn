@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://fcbsgc3ts6h0"]
+
+[ext_resource type="Script" uid="uid://boj0d3burpa4m" path="res://Scripts/night_manager.gd" id="1_0erk6"]
+[ext_resource type="FontFile" uid="uid://4cutukr3jbq7" path="res://Font/LTRemark-Bold.otf" id="2_rvf0p"]
+[ext_resource type="FontFile" uid="uid://d3qav01aq3ru6" path="res://Font/LTRemark-Regular.otf" id="3_feijd"]
+
+[node name="NightManager" type="Control" unique_id=1382226282]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_0erk6")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=423749917]
+
+[node name="TimeLabel" type="Label" parent="CanvasLayer" unique_id=1564395664]
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -101.99951
+offset_top = 26.0
+offset_right = 102.00049
+offset_bottom = 81.00001
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("2_rvf0p")
+theme_override_font_sizes/font_size = 18
+text = "03:42 AM
+UNTIL DAWN: 02:18:00"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VictoryCanvas" type="CanvasLayer" parent="CanvasLayer" unique_id=1318926925]
+visible = false
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer/VictoryCanvas" unique_id=1215340055]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.015686275, 0.09803922, 0.14117648, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer/VictoryCanvas" unique_id=2108636214]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="CanvasLayer/VictoryCanvas/VBoxContainer" unique_id=1709593589]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_rvf0p")
+theme_override_font_sizes/font_size = 36
+text = "SHIFT COMPLETED"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MessageLabel" type="Label" parent="CanvasLayer/VictoryCanvas/VBoxContainer" unique_id=1682179386]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_feijd")
+theme_override_font_sizes/font_size = 24
+text = "You survived the night."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ContinueLabel" type="Label" parent="CanvasLayer/VictoryCanvas/VBoxContainer" unique_id=1190865428]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_rvf0p")
+theme_override_font_sizes/font_size = 24
+text = "PRESS SPACE TO CONTINUE"
+horizontal_alignment = 1
+vertical_alignment = 1

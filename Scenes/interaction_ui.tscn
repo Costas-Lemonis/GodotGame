@@ -1,11 +1,20 @@
 [gd_scene format=3 uid="uid://c1vl5da3fx3fg"]
 
+[ext_resource type="FontFile" uid="uid://4cutukr3jbq7" path="res://Font/LTRemark-Bold.otf" id="1_qemkw"]
+
 [node name="InteractionUI" type="CanvasLayer" unique_id=282019083]
 
 [node name="Label" type="Label" parent="." unique_id=483470665]
-visible = false
-offset_right = 40.0
-offset_bottom = 23.0
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -93.0
+offset_top = 235.0
+offset_right = 93.0
+offset_bottom = 260.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("1_qemkw")
+theme_override_font_sizes/font_size = 24
 text = "Press E to interact"
 horizontal_alignment = 1
 vertical_alignment = 1

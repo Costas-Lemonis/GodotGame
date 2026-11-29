@@ -1,39 +1,37 @@
 [gd_scene format=3 uid="uid://bjjy2aaj8lsru"]
 
 [ext_resource type="Script" uid="uid://c0qjmxyb2s6xq" path="res://Scripts/door.gd" id="1_w6aom"]
-
-[sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_hyhkd"]
+[ext_resource type="Texture2D" uid="uid://bmuogrpuwpvq6" path="res://Sprites/door.png" id="2_p0e35"]
+[ext_resource type="FontFile" uid="uid://d3qav01aq3ru6" path="res://Font/LTRemark-Regular.otf" id="3_fahql"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_snp7k"]
-size = Vector2(58, 94)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_76xx5"]
-size = Vector2(34, 87)
+size = Vector2(216, 371)
 
 [node name="Door" type="Area2D" unique_id=244067046 groups=["interactables"]]
 collision_layer = 4
 script = ExtResource("1_w6aom")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=612512441]
-position = Vector2(9.536743e-07, 0)
-scale = Vector2(53.999996, 90)
-texture = SubResource("PlaceholderTexture2D_hyhkd")
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1253090220]
+position = Vector2(0, -181)
+texture = ExtResource("2_p0e35")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=701698]
+position = Vector2(0, -182.5)
 shape = SubResource("RectangleShape2D_snp7k")
 
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1330672260]
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=920126457]
-position = Vector2(0, -0.5)
-shape = SubResource("RectangleShape2D_76xx5")
-
 [node name="LockedLabel" type="Label" parent="." unique_id=2049527742]
-visible = false
-offset_left = -33.0
-offset_top = -76.0
-offset_right = 30.0
-offset_bottom = -53.0
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -35.0
+offset_top = -314.0
+offset_right = 36.0
+offset_bottom = -288.0
+grow_horizontal = 2
+theme_override_fonts/font = ExtResource("3_fahql")
+theme_override_font_sizes/font_size = 24
 text = "LOCKED"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="EntryPosition" type="Marker2D" parent="." unique_id=113031195]

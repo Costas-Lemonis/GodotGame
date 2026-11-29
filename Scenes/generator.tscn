@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cro0vqriotmu4" path="res://Scripts/generator.gd" id="1_3lb5q"]
 [ext_resource type="Texture2D" uid="uid://donfr4qfmuj41" path="res://Sprites/generator.png" id="2_8su6d"]
+[ext_resource type="FontFile" uid="uid://d3qav01aq3ru6" path="res://Font/LTRemark-Regular.otf" id="3_pyrd2"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hyhkd"]
 size = Vector2(597, 391)
@@ -22,11 +23,26 @@ position = Vector2(0, -180.5)
 shape = SubResource("RectangleShape2D_hyhkd")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=395685139]
+position = Vector2(0, -376)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1043245149]
 position = Vector2(-0.5, -183.5)
 shape = SubResource("RectangleShape2D_76xx5")
 
 [node name="StatusLabel" type="Label" parent="." unique_id=773288350]
-offset_right = 40.0
-offset_bottom = 23.0
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -63.0
+offset_top = -424.0
+offset_right = 63.0
+offset_bottom = -398.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("3_pyrd2")
+theme_override_font_sizes/font_size = 24
+text = "Fuse requared"
+horizontal_alignment = 1
+vertical_alignment = 1

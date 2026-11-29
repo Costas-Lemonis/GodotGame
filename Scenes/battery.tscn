@@ -6,7 +6,8 @@
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_snp7k"]
 size = Vector2(46, 16)
 
-[node name="Battery" type="Area2D" unique_id=443200178]
+[node name="Battery" type="Area2D" unique_id=443200178 groups=["interactables"]]
+collision_layer = 4
 script = ExtResource("1_23u8t")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1072716470]

@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://b883r2l4ew6b0"]
+
+[ext_resource type="Script" uid="uid://bsa7n38eqr1lb" path="res://Scripts/object_id.gd" id="1_t5wkb"]
+[ext_resource type="Texture2D" uid="uid://cbd157ftw8bq2" path="res://Sprites/Paintings/paint3.png" id="1_vskfb"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_snp7k"]
+size = Vector2(413, 504)
+
+[node name="Painting" type="Area2D" unique_id=159415939 groups=["interactables"]]
+collision_layer = 4
+script = ExtResource("1_t5wkb")
+key_id = "painting"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1676755360]
+position = Vector2(0, -253)
+texture = ExtResource("1_vskfb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=587061809]
+position = Vector2(-0.5, -265)
+shape = SubResource("RectangleShape2D_snp7k")

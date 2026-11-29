@@ -1,0 +1,41 @@
+[gd_scene format=3 uid="uid://bnwjntnlq2j7"]
+
+[ext_resource type="Script" uid="uid://d1nqjq6opu4y6" path="res://Scripts/objective_ui.gd" id="1_88tbw"]
+[ext_resource type="FontFile" uid="uid://4cutukr3jbq7" path="res://Font/LTRemark-Bold.otf" id="1_dn1uc"]
+[ext_resource type="FontFile" uid="uid://d3qav01aq3ru6" path="res://Font/LTRemark-Regular.otf" id="3_cwbmn"]
+
+[node name="ObjectiveUI" type="CanvasLayer" unique_id=282019083]
+layer = 5
+script = ExtResource("1_88tbw")
+
+[node name="Panel" type="Panel" parent="." unique_id=1818996678]
+offset_left = 26.0
+offset_top = 133.165
+offset_right = 171.0
+offset_bottom = 258.1651
+
+[node name="VBoxContainer" type="VBoxContainer" parent="Panel" unique_id=1589970418]
+layout_mode = 0
+offset_left = 6.0
+offset_top = 20.0
+offset_right = 139.0
+offset_bottom = 95.0
+theme_override_constants/separation = 8
+
+[node name="TitleLabel" type="Label" parent="Panel/VBoxContainer" unique_id=483470665]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_dn1uc")
+theme_override_font_sizes/font_size = 24
+text = "Objectives"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="PaintingObjective" type="Label" parent="Panel/VBoxContainer" unique_id=1620443550]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_cwbmn")
+text = "Restore the Painting"
+
+[node name="StatueObjective" type="Label" parent="Panel/VBoxContainer" unique_id=1281404572]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_cwbmn")
+text = "Restore the Statue"

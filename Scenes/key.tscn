@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cd2lt5m86pca"]
 
-[ext_resource type="Script" uid="uid://cabg2fgq4owub" path="res://Scripts/key.gd" id="1_ut0wq"]
+[ext_resource type="Script" uid="uid://bsa7n38eqr1lb" path="res://Scripts/object_id.gd" id="1_ut0wq"]
 
 [sub_resource type="PlaceholderTexture2D" id="PlaceholderTexture2D_brn0f"]
 

@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://dw0vg8l4bpxpv"]
+
+[ext_resource type="Script" uid="uid://cdlrdqj4yoinf" path="res://Scripts/intro_canvas.gd" id="1_t40ew"]
+[ext_resource type="FontFile" uid="uid://4cutukr3jbq7" path="res://Font/LTRemark-Bold.otf" id="2_62r8p"]
+[ext_resource type="FontFile" uid="uid://d3qav01aq3ru6" path="res://Font/LTRemark-Regular.otf" id="3_nc7jp"]
+
+[node name="IntroCanvas" type="CanvasLayer" unique_id=1238119374]
+script = ExtResource("1_t40ew")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=200735676]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+color = Color(0.017525889, 0.09622798, 0.14111766, 1)
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=950670386]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 36
+alignment = 1
+
+[node name="TitleLabel" type="Label" parent="VBoxContainer" unique_id=424868158]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_62r8p")
+theme_override_font_sizes/font_size = 36
+text = "NIGHT SHIFT"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StoryLabel" type="Label" parent="VBoxContainer" unique_id=1304270722]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_nc7jp")
+theme_override_font_sizes/font_size = 24
+text = "You are the night security guard at a museum. Your job is to make it through the night until sunrise.
+
+Something is wrong inside the museum. Strange things are moving, and you are not alone."
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="ControlsLabel" type="Label" parent="VBoxContainer" unique_id=1421875796]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_nc7jp")
+theme_override_font_sizes/font_size = 24
+text = "CONTROLS
+
+A / D — Move
+
+SPACE — Jump / Start
+
+E — Interact
+
+Β — Use battery
+
+LEFT CLICK — Flashlight"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="StartLabel" type="Label" parent="VBoxContainer" unique_id=1880891749]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("2_62r8p")
+theme_override_font_sizes/font_size = 24
+text = "PRESS SPACE TO START"
+horizontal_alignment = 1
+vertical_alignment = 1

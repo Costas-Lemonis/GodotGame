@@ -1,5 +1,6 @@
 [gd_scene format=3 uid="uid://prny4m7jq6cg"]
 
+[ext_resource type="PackedScene" uid="uid://dw0vg8l4bpxpv" path="res://Scenes/intro_canvas.tscn" id="1_bwj6o"]
 [ext_resource type="PackedScene" uid="uid://7c2lths66mkj" path="res://Scenes/player.tscn" id="1_ebmjs"]
 [ext_resource type="Texture2D" uid="uid://dkywxcjkgcsj2" path="res://Sprites/Background/art.png" id="1_rku1e"]
 [ext_resource type="Texture2D" uid="uid://bah8bgianaqf5" path="res://Sprites/Background/col.png" id="2_nb51f"]
@@ -9,132 +10,301 @@
 [ext_resource type="PackedScene" uid="uid://bhkjv6eaqairx" path="res://Scenes/enemy.tscn" id="3_wrm1d"]
 [ext_resource type="PackedScene" uid="uid://bxvrk7sywmxs0" path="res://Scenes/battery.tscn" id="4_3dryh"]
 [ext_resource type="Texture2D" uid="uid://dpg0fqatfvbj1" path="res://Sprites/Background/dino.png" id="4_ewbju"]
-[ext_resource type="PackedScene" uid="uid://dy07d2uyise6e" path="res://Scenes/testinteract.tscn" id="5_wowpa"]
 [ext_resource type="PackedScene" uid="uid://bjjy2aaj8lsru" path="res://Scenes/door.tscn" id="6_1l0tm"]
+[ext_resource type="Texture2D" uid="uid://cjo77hin8bqhp" path="res://Sprites/Background/stairs.png" id="7_cwurv"]
 [ext_resource type="PackedScene" uid="uid://cd2lt5m86pca" path="res://Scenes/key.tscn" id="7_v158k"]
 [ext_resource type="PackedScene" uid="uid://f3bwd3tjj723" path="res://Scenes/generator.tscn" id="8_h4fw4"]
+[ext_resource type="Texture2D" uid="uid://hysg3lgp5cr7" path="res://Sprites/Background/stairs3.png" id="9_8m3t6"]
+[ext_resource type="Texture2D" uid="uid://jl0oouj6qd8v" path="res://Sprites/Background/stairs2.png" id="9_ese38"]
 [ext_resource type="PackedScene" uid="uid://w5qlvp52h06f" path="res://Scenes/fuse.tscn" id="9_ldgsr"]
 [ext_resource type="PackedScene" uid="uid://jnot2nqjrm7w" path="res://Scenes/hiding_spot.tscn" id="11_o5yvi"]
 [ext_resource type="Texture2D" uid="uid://4fj2slf1613g" path="res://Sprites/Lights/test.png" id="13_nb51f"]
+[ext_resource type="PackedScene" uid="uid://6w71ce5loifq" path="res://Scenes/statue_spot.tscn" id="14_bu0y5"]
+[ext_resource type="Texture2D" uid="uid://cd1ka3bm0uebp" path="res://Sprites/Dino/dino3.png" id="14_lmoi6"]
 [ext_resource type="Texture2D" uid="uid://dldgtsff4a2n3" path="res://Sprites/Lights/Untitled.png" id="14_nnt18"]
+[ext_resource type="Texture2D" uid="uid://b32inxgnwh4yc" path="res://Sprites/Background/reception.png" id="14_vs120"]
+[ext_resource type="Texture2D" uid="uid://6nckmeuj74p2" path="res://Sprites/Dino/dino4.png" id="15_6uxt2"]
+[ext_resource type="Texture2D" uid="uid://8oxctnw2fr3d" path="res://Sprites/Dino/dino2.png" id="15_ym3tv"]
+[ext_resource type="PackedScene" uid="uid://baocm2dmj1mp4" path="res://Scenes/statue.tscn" id="18_6a4tp"]
+[ext_resource type="Texture2D" uid="uid://c0lqp71c7sxmg" path="res://Sprites/Background/storage.png" id="18_631el"]
 [ext_resource type="Texture2D" uid="uid://ct3vswm5aoavh" path="res://Sprites/Statues/stat1.png" id="18_iivbl"]
 [ext_resource type="Texture2D" uid="uid://cdp7oaf27daa3" path="res://Sprites/Statues/stat4.png" id="19_7nbq1"]
+[ext_resource type="Texture2D" uid="uid://0gcrnj2gd1w1" path="res://Sprites/Statues/stat3.png" id="19_xe308"]
 [ext_resource type="Texture2D" uid="uid://dqxailoal2gmd" path="res://Sprites/Statues/stat8.png" id="20_exi56"]
+[ext_resource type="PackedScene" uid="uid://b883r2l4ew6b0" path="res://Scenes/painting.tscn" id="20_f3c8l"]
 [ext_resource type="Texture2D" uid="uid://bdng7537osikb" path="res://Sprites/Statues/stat10.png" id="21_7t8sx"]
 [ext_resource type="Texture2D" uid="uid://cq8xpy0ujatln" path="res://Sprites/Paintings/paint1.png" id="22_vm72l"]
 [ext_resource type="Texture2D" uid="uid://b4v13b46xelvm" path="res://Sprites/Paintings/paint2.png" id="23_22asu"]
-[ext_resource type="Texture2D" uid="uid://cbd157ftw8bq2" path="res://Sprites/Paintings/paint3.png" id="24_fkdbe"]
+[ext_resource type="PackedScene" uid="uid://diar4dawwgdt4" path="res://Scenes/painting_spot.tscn" id="24_bu0y5"]
 [ext_resource type="Texture2D" uid="uid://bdhiafje7idk3" path="res://Sprites/Paintings/paint4.png" id="25_81klo"]
 [ext_resource type="Texture2D" uid="uid://e4bl6b4pihhk" path="res://Sprites/Paintings/paint5.png" id="26_tgy6u"]
 [ext_resource type="Texture2D" uid="uid://o55l4xl7qfch" path="res://Sprites/Paintings/paint6.png" id="27_cwurv"]
+[ext_resource type="Texture2D" uid="uid://cnshhtorexryd" path="res://Sprites/Background/colleft.png" id="30_mucmn"]
+[ext_resource type="Texture2D" uid="uid://q0fdh1yme0hy" path="res://Sprites/Background/colright.png" id="31_8m3t6"]
+[ext_resource type="Texture2D" uid="uid://bsf60foxky3qm" path="res://Sprites/Statues/stat9.png" id="32_ese38"]
+[ext_resource type="Texture2D" uid="uid://dm8j7i04qseok" path="res://Sprites/Dino/dino6.png" id="38_6uxt2"]
+[ext_resource type="Texture2D" uid="uid://c2gspwfqy7jpb" path="res://Sprites/Dino/dino7.png" id="38_ym3tv"]
+[ext_resource type="PackedScene" uid="uid://fcbsgc3ts6h0" path="res://Scenes/night_manager.tscn" id="41_f3c8l"]
+[ext_resource type="Texture2D" uid="uid://b1uya3g8ig6qr" path="res://Sprites/ticketsbooth.png" id="46_v2cs8"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_qxrlw"]
 
-[sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_snp7k"]
-normal = Vector2(1, 0)
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_snp7k"]
+size = Vector2(8982, 20)
 
 [node name="Game" type="Node2D" unique_id=1764512823]
 
-[node name="Rooms" type="Node2D" parent="." unique_id=1083499914]
+[node name="NightManager" parent="." unique_id=1382226282 instance=ExtResource("41_f3c8l")]
+starting_hour = 12
 
-[node name="Room_Art1" type="TextureRect" parent="." unique_id=1741648220]
-offset_right = 40.0
-offset_bottom = 40.0
+[node name="Boundaries" type="StaticBody2D" parent="." unique_id=646752222]
+position = Vector2(124, 196)
+
+[node name="Collision_World" type="CollisionShape2D" parent="Boundaries" unique_id=790530872]
+position = Vector2(-124, 1333)
+shape = SubResource("WorldBoundaryShape2D_qxrlw")
+
+[node name="Collision_MainFloor" type="CollisionShape2D" parent="Boundaries" unique_id=1603619263]
+position = Vector2(3014, 574)
+shape = SubResource("RectangleShape2D_snp7k")
+
+[node name="Collision_Right" type="CollisionShape2D" parent="Boundaries" unique_id=833133953]
+position = Vector2(7376, 202)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_snp7k")
+
+[node name="Collision_2ndFloor" type="CollisionShape2D" parent="Boundaries" unique_id=1590260943]
+position = Vector2(1350, -206)
+shape = SubResource("RectangleShape2D_snp7k")
+
+[node name="Collision_Left" type="CollisionShape2D" parent="Boundaries" unique_id=1465690532]
+position = Vector2(-1404, 202)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_snp7k")
+
+[node name="Collision_Right2" type="CollisionShape2D" parent="Boundaries" unique_id=1415662894]
+position = Vector2(3791, -4682)
+rotation = 1.5707964
+shape = SubResource("RectangleShape2D_snp7k")
+
+[node name="Backgrounds" type="Node2D" parent="." unique_id=1709326368]
+
+[node name="Rooms" type="Node2D" parent="Backgrounds" unique_id=1083499914]
+
+[node name="2ndFloor" type="Node2D" parent="Backgrounds/Rooms" unique_id=914976173]
+
+[node name="Storage" type="Sprite2D" parent="Backgrounds/Rooms/2ndFloor" unique_id=1333756787]
+position = Vector2(-651, -390)
+texture = ExtResource("18_631el")
+
+[node name="Dino2" type="Sprite2D" parent="Backgrounds/Rooms/2ndFloor" unique_id=1571669202]
+position = Vector2(2972, -390)
+texture = ExtResource("4_ewbju")
+
+[node name="Dino" type="Sprite2D" parent="Backgrounds/Rooms/2ndFloor" unique_id=1427048926]
+position = Vector2(1784, -390)
+texture = ExtResource("4_ewbju")
+
+[node name="Stairs3" type="Sprite2D" parent="Backgrounds/Rooms/2ndFloor" unique_id=2003648393]
+position = Vector2(412, -390)
+texture = ExtResource("9_8m3t6")
+
+[node name="Dino3" type="Sprite2D" parent="Backgrounds/Rooms/2ndFloor" unique_id=1286534698]
+position = Vector2(1256, -255.00002)
+scale = Vector2(1.6452283, 1.6452283)
+texture = ExtResource("14_lmoi6")
+
+[node name="Dino4" type="Sprite2D" parent="Backgrounds/Rooms/2ndFloor" unique_id=1951497812]
+position = Vector2(3486, -219.99998)
+scale = Vector2(1.4251101, 1.4251101)
+texture = ExtResource("15_6uxt2")
+flip_h = true
+
+[node name="1stFloor" type="Node2D" parent="Backgrounds/Rooms" unique_id=701154186]
+
+[node name="Dino" type="Sprite2D" parent="Backgrounds/Rooms/1stFloor" unique_id=1578938564]
+position = Vector2(6554, 390)
+texture = ExtResource("4_ewbju")
+
+[node name="Stairs" type="Sprite2D" parent="Backgrounds/Rooms/1stFloor" unique_id=1995947931]
+position = Vector2(4252, 390)
+texture = ExtResource("7_cwurv")
+
+[node name="Reception" type="Sprite2D" parent="Backgrounds/Rooms/1stFloor" unique_id=283065796]
+position = Vector2(-651, 390)
+texture = ExtResource("14_vs120")
+
+[node name="Room_Statues" type="TextureRect" parent="Backgrounds/Rooms/1stFloor" unique_id=6983859]
+offset_left = 4664.0
+offset_right = 6584.0
+offset_bottom = 780.0
+texture = ExtResource("4_ewbju")
+
+[node name="Stat1" type="Sprite2D" parent="Backgrounds/Rooms/1stFloor/Room_Statues" unique_id=828036552]
+position = Vector2(446, 499)
+scale = Vector2(0.9, 0.9)
+texture = ExtResource("18_iivbl")
+
+[node name="Stat4" type="Sprite2D" parent="Backgrounds/Rooms/1stFloor/Room_Statues" unique_id=784755050]
+position = Vector2(1494, 481)
+texture = ExtResource("19_7nbq1")
+
+[node name="Room_Art3" type="TextureRect" parent="Backgrounds/Rooms/1stFloor" unique_id=1599986532]
+offset_right = 1920.0
+offset_bottom = 780.0
+texture = ExtResource("2_nb51f")
+
+[node name="Room_Art4" type="TextureRect" parent="Backgrounds/Rooms/1stFloor" unique_id=1061924013]
+offset_left = 1920.0
+offset_right = 3840.0
+offset_bottom = 780.0
+texture = ExtResource("2_nb51f")
+
+[node name="Room_Art1" type="TextureRect" parent="Backgrounds/Rooms/1stFloor" unique_id=1741648220]
+offset_right = 1920.0
+offset_bottom = 780.0
 texture = ExtResource("1_rku1e")
 
-[node name="Room_Art2" type="TextureRect" parent="." unique_id=671183619]
+[node name="Room_Art2" type="TextureRect" parent="Backgrounds/Rooms/1stFloor" unique_id=671183619]
 offset_left = 1920.0
 offset_right = 3840.0
 offset_bottom = 780.0
 texture = ExtResource("2_rfjv2")
 
-[node name="Room_Statues" type="TextureRect" parent="." unique_id=6983859]
-offset_left = 5142.0
-offset_right = 7062.0
-offset_bottom = 780.0
-texture = ExtResource("4_ewbju")
+[node name="Paint1" type="Sprite2D" parent="Backgrounds/Rooms/1stFloor" unique_id=804948338]
+position = Vector2(298, 319)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("22_vm72l")
 
-[node name="Stat1" type="Sprite2D" parent="Room_Statues" unique_id=828036552]
-position = Vector2(446, 499)
-scale = Vector2(0.9, 0.9)
-texture = ExtResource("18_iivbl")
+[node name="Paint2" type="Sprite2D" parent="Backgrounds/Rooms/1stFloor" unique_id=1981598738]
+position = Vector2(1484.9999, 325)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("23_22asu")
 
-[node name="Stat4" type="Sprite2D" parent="Room_Statues" unique_id=784755050]
-position = Vector2(1494, 481)
-texture = ExtResource("19_7nbq1")
+[node name="Paint4" type="Sprite2D" parent="Backgrounds/Rooms/1stFloor" unique_id=1606998285]
+position = Vector2(2193, 300)
+scale = Vector2(0.8, 0.8)
+texture = ExtResource("25_81klo")
 
-[node name="Room_Stairs" type="TextureRect" parent="." unique_id=1466912218]
-offset_left = 3840.0
-offset_right = 5142.0
-offset_bottom = 780.0
-texture = ExtResource("3_1phco")
+[node name="Paint5" type="Sprite2D" parent="Backgrounds/Rooms/1stFloor" unique_id=1151757421]
+position = Vector2(3509, 301)
+scale = Vector2(0.79948413, 0.78504395)
+texture = ExtResource("26_tgy6u")
 
-[node name="Room_Basement" type="TextureRect" parent="." unique_id=85381479]
-offset_left = 2543.0
+[node name="Paint6" type="Sprite2D" parent="Backgrounds/Rooms/1stFloor" unique_id=2042348893]
+position = Vector2(2829, 326)
+scale = Vector2(0.7, 0.7)
+texture = ExtResource("27_cwurv")
+
+[node name="Stat9" type="Sprite2D" parent="Backgrounds/Rooms/1stFloor" unique_id=1506949240]
+position = Vector2(7095, 475)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("32_ese38")
+
+[node name="Ticketsbooth" type="Sprite2D" parent="Backgrounds/Rooms/1stFloor" unique_id=713478495]
+position = Vector2(-470.9995, 502)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("46_v2cs8")
+
+[node name="Basement" type="Node2D" parent="Backgrounds/Rooms" unique_id=1895173834]
+
+[node name="Room_Basement" type="TextureRect" parent="Backgrounds/Rooms/Basement" unique_id=85381479]
+offset_left = 1714.0
 offset_top = 780.0
-offset_right = 3845.0
+offset_right = 3016.0
 offset_bottom = 1560.0
 texture = ExtResource("3_1phco")
 
+[node name="Stairs2" type="Sprite2D" parent="Backgrounds/Rooms/Basement" unique_id=957279307]
+position = Vector2(3428, 1170)
+texture = ExtResource("9_ese38")
+
+[node name="StatueSpot" parent="Backgrounds/Rooms" unique_id=531292619 instance=ExtResource("14_bu0y5")]
+position = Vector2(6664, 724)
+
+[node name="Statue" parent="Backgrounds/Rooms" unique_id=379801821 instance=ExtResource("18_6a4tp")]
+position = Vector2(2781, 1518)
+scale = Vector2(0.5, 0.5)
+
+[node name="Painting" parent="Backgrounds" unique_id=159415939 instance=ExtResource("20_f3c8l")]
+position = Vector2(-1046, -14.000015)
+scale = Vector2(0.8, 0.8)
+
+[node name="Doors" type="Node2D" parent="Backgrounds" unique_id=31452247]
+
+[node name="Door_Basement" parent="Backgrounds/Doors" unique_id=244067046 node_paths=PackedStringArray("connected_door") instance=ExtResource("6_1l0tm")]
+position = Vector2(4046, 706)
+required_key_id = "key_basement"
+connected_door = NodePath("../Door_Basement_2")
+
+[node name="Door_Attic" parent="Backgrounds/Doors" unique_id=1252737764 node_paths=PackedStringArray("connected_door") instance=ExtResource("6_1l0tm")]
+position = Vector2(4458, 706)
+required_key_id = "key_2floor"
+connected_door = NodePath("../Door_Attic_2")
+
+[node name="Door_Basement_2" parent="Backgrounds/Doors" unique_id=1104374025 node_paths=PackedStringArray("connected_door") instance=ExtResource("6_1l0tm")]
+position = Vector2(3433, 1486)
+required_key_id = "key_basement"
+connected_door = NodePath("../Door_Basement")
+
+[node name="Door_Attic_2" parent="Backgrounds/Doors" unique_id=738219404 node_paths=PackedStringArray("connected_door") instance=ExtResource("6_1l0tm")]
+position = Vector2(411, -74)
+required_key_id = "key_attic"
+connected_door = NodePath("../Door_Attic")
+
+[node name="HideSpots" type="Node2D" parent="Backgrounds" unique_id=887654]
+
+[node name="HidingSpot2" parent="Backgrounds/HideSpots" unique_id=1822708428 instance=ExtResource("11_o5yvi")]
+position = Vector2(2570, 1511)
+
+[node name="HidingSpot" parent="Backgrounds/HideSpots" unique_id=877855863 instance=ExtResource("11_o5yvi")]
+position = Vector2(-623, -22)
+
+[node name="PaintingSpot" parent="." unique_id=719451190 instance=ExtResource("24_bu0y5")]
+position = Vector2(927, 522)
+scale = Vector2(0.8, 0.8)
+
+[node name="Generator" parent="." unique_id=588941290 instance=ExtResource("8_h4fw4")]
+position = Vector2(2054, 1525)
+
 [node name="Player" parent="." unique_id=611360004 instance=ExtResource("1_ebmjs")]
-position = Vector2(4671, 675)
+position = Vector2(-1094, 756)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1908670219]
-position = Vector2(-16, -249)
+position = Vector2(-16, -335)
 zoom = Vector2(0.93, 0.93)
 position_smoothing_enabled = true
-
-[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=646752222]
-position = Vector2(124, 196)
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=612935041]
-position = Vector2(0, 560)
-shape = SubResource("WorldBoundaryShape2D_qxrlw")
-
-[node name="CollisionShape2D2" type="CollisionShape2D" parent="StaticBody2D" unique_id=898199054]
-position = Vector2(-410, 645)
-shape = SubResource("WorldBoundaryShape2D_snp7k")
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=824521310]
 position = Vector2(124, 196)
 color = Color(0.122984864, 0.12298489, 0.12298482, 1)
 
 [node name="Enemy" parent="." unique_id=600543685 node_paths=PackedStringArray("left_point", "right_point") instance=ExtResource("3_wrm1d")]
-position = Vector2(3631, 647)
+position = Vector2(3631, -134)
 left_point = NodePath("../PatrolPoints/LeftPoint")
 right_point = NodePath("../PatrolPoints/RightPoint")
 
 [node name="Battery" parent="." unique_id=443200178 instance=ExtResource("4_3dryh")]
 position = Vector2(1671, 579)
 
-[node name="Area2D" parent="." unique_id=2018432183 instance=ExtResource("5_wowpa")]
-position = Vector2(289, -201)
+[node name="Key_Basement" parent="." unique_id=1172855448 instance=ExtResource("7_v158k")]
+position = Vector2(2842, -125)
+key_id = "key_basement"
 
-[node name="Door" parent="." unique_id=244067046 instance=ExtResource("6_1l0tm")]
-position = Vector2(1851, 715)
-
-[node name="Key" parent="." unique_id=1172855448 instance=ExtResource("7_v158k")]
-position = Vector2(-37, 157)
-
-[node name="Generator" parent="." unique_id=588941290 instance=ExtResource("8_h4fw4")]
-position = Vector2(3455, 1519)
+[node name="Key_2Floor" parent="." unique_id=392704836 instance=ExtResource("7_v158k")]
+position = Vector2(-789, 642)
+key_id = "key_2floor"
 
 [node name="Fuse" parent="." unique_id=98969771 instance=ExtResource("9_ldgsr")]
 position = Vector2(1442, 621)
 
-[node name="HidingSpot" parent="." unique_id=877855863 instance=ExtResource("11_o5yvi")]
-position = Vector2(2958, 1511)
-
 [node name="PatrolPoints" type="Node2D" parent="." unique_id=783092841]
 
 [node name="LeftPoint" type="Marker2D" parent="PatrolPoints" unique_id=766242170]
-position = Vector2(-1071, 0)
+position = Vector2(-1219, 0)
 
 [node name="RightPoint" type="Marker2D" parent="PatrolPoints" unique_id=1205268343]
-position = Vector2(2636, 0)
-
-[node name="PauseMenu" parent="." unique_id=434757824 instance=ExtResource("2_qxrlw")]
-visible = false
+position = Vector2(3836, 0)
 
 [node name="Lights" type="Node2D" parent="." unique_id=1093290113]
 
@@ -154,77 +324,127 @@ texture = ExtResource("13_nb51f")
 texture_scale = 1.25
 
 [node name="PointLight2D" type="PointLight2D" parent="Lights" unique_id=1332840731 groups=["generator_lights"]]
-position = Vector2(2850, 914)
+position = Vector2(2065, 914)
 energy = 2.0
 texture = ExtResource("13_nb51f")
 texture_scale = 1.25
 
 [node name="PointLight2D2" type="PointLight2D" parent="Lights" unique_id=923368818 groups=["generator_lights"]]
-position = Vector2(3498, 995)
+position = Vector2(2713, 995)
 energy = 2.0
 texture = ExtResource("14_nnt18")
 
-[node name="FrontObjects" type="Node2D" parent="." unique_id=55060991]
-position = Vector2(5866, 568)
+[node name="Forgrounds" type="Node2D" parent="." unique_id=1394450087]
 
-[node name="Statues" type="Node2D" parent="FrontObjects" unique_id=254528761]
+[node name="Statues" type="Node2D" parent="Forgrounds" unique_id=254528761]
+position = Vector2(5402, 568)
 
-[node name="Stat8" type="Sprite2D" parent="FrontObjects/Statues" unique_id=271389792]
+[node name="Stat8" type="Sprite2D" parent="Forgrounds/Statues" unique_id=271389792]
 position = Vector2(474, -33)
 texture = ExtResource("20_exi56")
 
-[node name="Stat10" type="Sprite2D" parent="FrontObjects/Statues" unique_id=980262511]
+[node name="Stat10" type="Sprite2D" parent="Forgrounds/Statues" unique_id=980262511]
 texture = ExtResource("21_7t8sx")
 
-[node name="Col" type="Node2D" parent="FrontObjects" unique_id=947000760]
+[node name="Dino5" type="Sprite2D" parent="Forgrounds/Statues" unique_id=1785368251]
+position = Vector2(-3638.854, -704.75)
+scale = Vector2(1.1156863, 1.1156863)
+texture = ExtResource("15_ym3tv")
 
-[node name="Room_Art3" type="TextureRect" parent="FrontObjects/Col" unique_id=1599986532]
-offset_left = -5866.0
-offset_top = -569.0
-offset_right = -3946.0
-offset_bottom = 211.0
+[node name="Col" type="Node2D" parent="Forgrounds" unique_id=947000760]
+position = Vector2(5866, 568)
+
+[node name="Stat3" type="Sprite2D" parent="Forgrounds/Col" unique_id=1579366673]
+position = Vector2(1494, -28)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("19_xe308")
+
+[node name="Dino7" type="Sprite2D" parent="Forgrounds/Col" unique_id=171567469]
+position = Vector2(-3588, -1021)
+texture = ExtResource("38_ym3tv")
+
+[node name="Col2" type="Sprite2D" parent="Forgrounds/Col" unique_id=1943068848]
+position = Vector2(-4082, -958)
 texture = ExtResource("2_nb51f")
 
-[node name="Room_Art4" type="TextureRect" parent="FrontObjects/Col" unique_id=1061924013]
-offset_left = -3946.0
-offset_top = -569.0
-offset_right = -2026.0
-offset_bottom = 211.0
-texture = ExtResource("2_nb51f")
+[node name="Colright" type="Sprite2D" parent="Forgrounds/Col" unique_id=1042228477]
+position = Vector2(-2886, 602)
+texture = ExtResource("31_8m3t6")
 
-[node name="TextureRect" type="TextureRect" parent="FrontObjects/Col" unique_id=508087097]
-offset_left = -724.0
+[node name="Colleft4" type="Sprite2D" parent="Forgrounds/Col" unique_id=1410051135]
+position = Vector2(-3086, -958)
+texture = ExtResource("30_mucmn")
+
+[node name="Colright2" type="Sprite2D" parent="Forgrounds/Col" unique_id=651000076]
+position = Vector2(-2062, 602)
+texture = ExtResource("31_8m3t6")
+
+[node name="Colleft2" type="Sprite2D" parent="Forgrounds/Col" unique_id=59274880]
+position = Vector2(-2813, 602)
+texture = ExtResource("30_mucmn")
+
+[node name="Colleft3" type="Sprite2D" parent="Forgrounds/Col" unique_id=210231066]
+position = Vector2(-1990, -178)
+texture = ExtResource("30_mucmn")
+
+[node name="Colright3" type="Sprite2D" parent="Forgrounds/Col" unique_id=176042299]
+position = Vector2(-1238, -178)
+texture = ExtResource("31_8m3t6")
+
+[node name="Colleft" type="Sprite2D" parent="Forgrounds/Col" unique_id=716017701]
+position = Vector2(-4116, 602)
+texture = ExtResource("30_mucmn")
+
+[node name="Colright4" type="Sprite2D" parent="Forgrounds/Col" unique_id=505896449]
+position = Vector2(1612, -178)
+texture = ExtResource("31_8m3t6")
+
+[node name="Dino6" type="Sprite2D" parent="Forgrounds/Col" unique_id=1526872191]
+position = Vector2(-2820.0002, -747)
+scale = Vector2(1.5491967, 1.5491966)
+texture = ExtResource("38_6uxt2")
+
+[node name="Colright5" type="Sprite2D" parent="Forgrounds/Col" unique_id=1217344431]
+position = Vector2(-1970, -958)
+texture = ExtResource("31_8m3t6")
+
+[node name="Colleft5" type="Sprite2D" parent="Forgrounds/Col" unique_id=1454213252]
+position = Vector2(754, -178)
+texture = ExtResource("30_mucmn")
+
+[node name="Colleft6" type="Sprite2D" parent="Forgrounds/Col" unique_id=417951419]
+position = Vector2(-7132, -178)
+texture = ExtResource("30_mucmn")
+
+[node name="Colright6" type="Sprite2D" parent="Forgrounds/Col" unique_id=988486486]
+position = Vector2(-5902, -178)
+texture = ExtResource("31_8m3t6")
+
+[node name="TextureRect" type="TextureRect" parent="Forgrounds/Col" unique_id=508087097]
+offset_left = -1202.0
 offset_top = -568.0
-offset_right = 1196.0
+offset_right = 718.0
 offset_bottom = 212.0
 texture = ExtResource("2_nb51f")
 
-[node name="Paint1" type="Sprite2D" parent="." unique_id=804948338]
-position = Vector2(298, 319)
-scale = Vector2(0.7, 0.7)
-texture = ExtResource("22_vm72l")
+[node name="Colright7" type="Sprite2D" parent="Forgrounds/Col" unique_id=2074471544]
+position = Vector2(-5078, -958)
+texture = ExtResource("31_8m3t6")
 
-[node name="Paint2" type="Sprite2D" parent="." unique_id=1981598738]
-position = Vector2(1484.9999, 325)
-scale = Vector2(0.7, 0.7)
-texture = ExtResource("23_22asu")
+[node name="Colleft7" type="Sprite2D" parent="Forgrounds/Col" unique_id=57497135]
+position = Vector2(-5830, -958)
+texture = ExtResource("30_mucmn")
 
-[node name="Paint3" type="Sprite2D" parent="." unique_id=705212516]
-position = Vector2(926, 335)
-scale = Vector2(0.7, 0.7)
-texture = ExtResource("24_fkdbe")
+[node name="Colright8" type="Sprite2D" parent="Forgrounds/Col" unique_id=2111503612]
+position = Vector2(-5902, -958)
+texture = ExtResource("31_8m3t6")
 
-[node name="Paint4" type="Sprite2D" parent="." unique_id=1606998285]
-position = Vector2(2193, 300)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("25_81klo")
+[node name="Colleft8" type="Sprite2D" parent="Forgrounds/Col" unique_id=1494092020]
+position = Vector2(-7132, -958)
+texture = ExtResource("30_mucmn")
 
-[node name="Paint5" type="Sprite2D" parent="." unique_id=1151757421]
-position = Vector2(3509, 303)
-scale = Vector2(0.8, 0.8)
-texture = ExtResource("26_tgy6u")
+[node name="IntroCanvas" parent="." unique_id=1238119374 instance=ExtResource("1_bwj6o")]
+layer = 10
 
-[node name="Paint6" type="Sprite2D" parent="." unique_id=2042348893]
-position = Vector2(2829, 326)
-scale = Vector2(0.7, 0.7)
-texture = ExtResource("27_cwurv")
+[node name="PauseMenu" parent="." unique_id=434757824 instance=ExtResource("2_qxrlw")]
+visible = false
