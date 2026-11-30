@@ -9,6 +9,6 @@ func interact(player: Node2D) -> void:
 	pickup_sound.play()
 
 	# Wait until sound finishes before removing object
-	await pickup_sound.finished
+	#await pickup_sound.finished
 
 	queue_free()

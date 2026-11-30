@@ -146,11 +146,13 @@ func _on_detection_area_body_entered(body: Node2D) -> void:
 		if body not in frozen_enemies:
 			frozen_enemies.append(body)
 			body.set_frozen(true)
+			body.set_player_in_light(true)
 
 
 func _on_detection_area_body_exited(body: Node2D) -> void:
 	if body.is_in_group("enemies"):
 		body.set_frozen(false)
+		body.set_player_in_light(false)
 		frozen_enemies.erase(body)
 
 

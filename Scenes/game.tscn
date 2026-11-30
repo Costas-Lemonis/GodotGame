@@ -88,12 +88,25 @@ rotation = 1.5707964
 shape = SubResource("RectangleShape2D_snp7k")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=1007177285]
-visible = false
 offset_left = -4119.0
-offset_top = -2646.0
-offset_right = 9054.0
-offset_bottom = 3138.0
-color = Color(0, 0, 0, 1)
+offset_top = -2494.0
+offset_right = -1285.0
+offset_bottom = 2023.0
+color = Color(0.4351923, 0.43519226, 0.43519226, 1)
+
+[node name="ColorRect2" type="ColorRect" parent="." unique_id=2028506246]
+offset_left = 7502.0
+offset_top = -2267.0
+offset_right = 10336.0
+offset_bottom = 2250.0
+color = Color(0.4351923, 0.43519226, 0.43519226, 1)
+
+[node name="ColorRect3" type="ColorRect" parent="." unique_id=949555962]
+offset_left = 3928.0
+offset_top = -1060.0
+offset_right = 7947.0
+offset_bottom = 23.0
+color = Color(0.4351923, 0.43519226, 0.43519226, 1)
 
 [node name="Backgrounds" type="Node2D" parent="." unique_id=1709326368]
 
@@ -273,7 +286,7 @@ position = Vector2(-1094, 756)
 scale = Vector2(1.3, 1.3)
 
 [node name="Camera2D" type="Camera2D" parent="Player" unique_id=1908670219]
-position = Vector2(-16, -335)
+position = Vector2(-9.999962, -260)
 zoom = Vector2(0.93, 0.93)
 position_smoothing_enabled = true
 
@@ -316,20 +329,17 @@ position = Vector2(1754, 1532)
 [node name="RightPoint" type="Marker2D" parent="Enemies/PatrolPoints/Enemy3" unique_id=356034583]
 position = Vector2(3095, 1546)
 
-[node name="Enemy1" parent="Enemies" unique_id=600543685 node_paths=PackedStringArray("left_point", "right_point") instance=ExtResource("3_wrm1d")]
-position = Vector2(3660, -108)
-left_point = NodePath("../PatrolPoints/Enemy1/LeftPoint")
-right_point = NodePath("../PatrolPoints/Enemy1/RightPoint")
+[node name="Enemy1" parent="Enemies" unique_id=600543685 instance=ExtResource("3_wrm1d")]
+position = Vector2(3660, -24.000008)
+scale = Vector2(1.8, 1.8)
 
-[node name="Enemy2" parent="Enemies" unique_id=716845960 node_paths=PackedStringArray("left_point", "right_point") instance=ExtResource("3_wrm1d")]
-position = Vector2(2077, 654)
-left_point = NodePath("../PatrolPoints/Enemy2/LeftPoint")
-right_point = NodePath("../PatrolPoints/Enemy2/RightPoint")
+[node name="Enemy2" parent="Enemies" unique_id=716845960 instance=ExtResource("3_wrm1d")]
+position = Vector2(5873.0005, 763)
+scale = Vector2(1.9, 1.9)
 
-[node name="Enemy3" parent="Enemies" unique_id=1579066803 node_paths=PackedStringArray("left_point", "right_point") instance=ExtResource("3_wrm1d")]
-position = Vector2(1958, 1460)
-left_point = NodePath("../PatrolPoints/Enemy3/LeftPoint")
-right_point = NodePath("../PatrolPoints/Enemy3/RightPoint")
+[node name="Enemy3" parent="Enemies" unique_id=1579066803 instance=ExtResource("3_wrm1d")]
+position = Vector2(1958, 1540)
+scale = Vector2(1.5, 1.5)
 
 [node name="Lights" type="Node2D" parent="." unique_id=1093290113]
 
@@ -446,6 +456,7 @@ texture_scale = 1.25
 position = Vector2(5402, 568)
 
 [node name="Stat8" type="Sprite2D" parent="Forgrounds/Statues" unique_id=271389792]
+visible = false
 position = Vector2(474, -33)
 texture = ExtResource("20_exi56")
 
@@ -550,13 +561,11 @@ position = Vector2(-7132, -958)
 texture = ExtResource("30_mucmn")
 
 [node name="GameOverUI" parent="." unique_id=1278448346 instance=ExtResource("45_32sfa")]
-visible = false
 
 [node name="IntroCanvas" parent="." unique_id=1238119374 instance=ExtResource("1_bwj6o")]
 layer = 10
 
 [node name="PauseMenu" parent="." unique_id=434757824 instance=ExtResource("2_qxrlw")]
-visible = false
 
 [node name="InteractiveObjects" type="Node2D" parent="." unique_id=609217442]
 

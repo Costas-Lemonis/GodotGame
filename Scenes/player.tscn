@@ -35,10 +35,10 @@ animations = [{
 }]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hyhkd"]
-size = Vector2(131, 191)
+size = Vector2(99, 191)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_8iepd"]
-size = Vector2(144, 186)
+size = Vector2(127, 186)
 
 [node name="Player" type="CharacterBody2D" unique_id=611360004 groups=["player"]]
 script = ExtResource("1_v0iea")
@@ -52,7 +52,7 @@ frame = 1
 frame_progress = 0.8896621
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=21817415]
-position = Vector2(0, -95)
+position = Vector2(-5.5, -95)
 shape = SubResource("RectangleShape2D_hyhkd")
 
 [node name="FlashlightPivot" type="Marker2D" parent="." unique_id=897100241]
@@ -88,7 +88,7 @@ collision_mask = 4
 monitorable = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="InteractionArea" unique_id=1524348899]
-position = Vector2(0, -93)
+position = Vector2(-2, -93)
 shape = SubResource("RectangleShape2D_8iepd")
 
 [node name="InventoryUI" type="CanvasLayer" parent="." unique_id=108558767]
