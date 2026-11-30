@@ -251,6 +251,10 @@ scale = Vector2(0.5, 0.5)
 position = Vector2(-1046, -14.000015)
 scale = Vector2(0.8, 0.8)
 
+[node name="PaintingSpot" parent="Backgrounds" unique_id=719451190 instance=ExtResource("24_bu0y5")]
+position = Vector2(927, 522)
+scale = Vector2(0.8, 0.8)
+
 [node name="Doors" type="Node2D" parent="Backgrounds" unique_id=31452247]
 
 [node name="Door_Basement" parent="Backgrounds/Doors" unique_id=244067046 node_paths=PackedStringArray("connected_door") instance=ExtResource("6_1l0tm")]
@@ -281,6 +285,9 @@ position = Vector2(2570, 1511)
 [node name="HidingSpot" parent="Backgrounds/HideSpots" unique_id=877855863 instance=ExtResource("11_o5yvi")]
 position = Vector2(-623, -22)
 
+[node name="HidingSpot3" parent="Backgrounds/HideSpots" unique_id=2069668101 instance=ExtResource("11_o5yvi")]
+position = Vector2(26, 732)
+
 [node name="Player" parent="." unique_id=611360004 instance=ExtResource("1_ebmjs")]
 position = Vector2(-1094, 756)
 scale = Vector2(1.3, 1.3)
@@ -289,10 +296,6 @@ scale = Vector2(1.3, 1.3)
 position = Vector2(-9.999962, -260)
 zoom = Vector2(0.93, 0.93)
 position_smoothing_enabled = true
-
-[node name="PaintingSpot" parent="." unique_id=719451190 instance=ExtResource("24_bu0y5")]
-position = Vector2(927, 522)
-scale = Vector2(0.8, 0.8)
 
 [node name="Generator" parent="." unique_id=588941290 instance=ExtResource("8_h4fw4")]
 position = Vector2(2054, 1525)
@@ -450,6 +453,25 @@ energy = 1.25
 texture = ExtResource("13_nb51f")
 texture_scale = 1.25
 
+[node name="InteractiveObjects" type="Node2D" parent="." unique_id=609217442]
+
+[node name="Battery" parent="InteractiveObjects" unique_id=443200178 instance=ExtResource("4_3dryh")]
+position = Vector2(3760, 1379)
+
+[node name="Key_Basement" parent="InteractiveObjects" unique_id=1172855448 instance=ExtResource("7_v158k")]
+position = Vector2(2800, -125)
+key_id = "key_basement"
+
+[node name="Key_2Floor" parent="InteractiveObjects" unique_id=392704836 instance=ExtResource("7_v158k")]
+position = Vector2(-473, 573)
+key_id = "key_2floor"
+
+[node name="Fuse" parent="InteractiveObjects" unique_id=98969771 instance=ExtResource("9_ldgsr")]
+position = Vector2(6935, 633)
+
+[node name="Battery2" parent="InteractiveObjects" unique_id=305544377 instance=ExtResource("4_3dryh")]
+position = Vector2(-1243, -144)
+
 [node name="Forgrounds" type="Node2D" parent="." unique_id=1394450087]
 
 [node name="Statues" type="Node2D" parent="Forgrounds" unique_id=254528761]
@@ -566,19 +588,3 @@ texture = ExtResource("30_mucmn")
 layer = 10
 
 [node name="PauseMenu" parent="." unique_id=434757824 instance=ExtResource("2_qxrlw")]
-
-[node name="InteractiveObjects" type="Node2D" parent="." unique_id=609217442]
-
-[node name="Battery" parent="InteractiveObjects" unique_id=443200178 instance=ExtResource("4_3dryh")]
-position = Vector2(-525, 579)
-
-[node name="Key_Basement" parent="InteractiveObjects" unique_id=1172855448 instance=ExtResource("7_v158k")]
-position = Vector2(2842, -125)
-key_id = "key_basement"
-
-[node name="Key_2Floor" parent="InteractiveObjects" unique_id=392704836 instance=ExtResource("7_v158k")]
-position = Vector2(-789, 642)
-key_id = "key_2floor"
-
-[node name="Fuse" parent="InteractiveObjects" unique_id=98969771 instance=ExtResource("9_ldgsr")]
-position = Vector2(1442, 621)

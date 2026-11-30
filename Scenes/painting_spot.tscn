@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://diar4dawwgdt4"]
 
 [ext_resource type="Script" uid="uid://7h85mmldt8x1" path="res://Scripts/placementspot.gd" id="1_8dt43"]
+[ext_resource type="Texture2D" uid="uid://pwv673agpj8v" path="res://Sprites/Paintings/paint3_spot.png" id="2_g4007"]
 [ext_resource type="Texture2D" uid="uid://cbd157ftw8bq2" path="res://Sprites/Paintings/paint3.png" id="2_n8rd7"]
 [ext_resource type="AudioStream" uid="uid://c2ubluwtge8ke" path="res://Sounds/pickup.mp3" id="3_fx4ei"]
 
@@ -14,7 +15,7 @@ script = ExtResource("1_8dt43")
 [node name="Sprite2D2" type="Sprite2D" parent="." unique_id=1286134729]
 modulate = Color(0, 0, 0, 1)
 position = Vector2(0, -253)
-texture = ExtResource("2_n8rd7")
+texture = ExtResource("2_g4007")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1126568413]
 position = Vector2(0, -253)
