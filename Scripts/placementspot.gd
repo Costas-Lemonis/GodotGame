@@ -1,9 +1,14 @@
+# PLACEMENT SPOT
+# A spot (e.g. empty painting frame or statue base) where the player places
+# an item to "restore" it and complete an objective..
 extends Area2D
 
+# Which item is needed here ("painting" or "statue")
 @export var required_item_id: String = "painting"
 
 var is_completed = false
 
+# The "restored" picture, hidden until the item is placed
 @onready var restored_sprite: Sprite2D = $Sprite2D
 
 
@@ -11,6 +16,7 @@ func _ready() -> void:
 	restored_sprite.hide()
 
 
+# Place the item if the player has it, otherwise print what is needed
 func interact(player: Node2D) -> void:
 
 	if is_completed:
@@ -22,6 +28,7 @@ func interact(player: Node2D) -> void:
 		print("You need: ", player.get_item_name(required_item_id))
 
 
+# Takes the item, shows the restored sprite and updates the objectives
 func place_object(player: Node2D) -> void:
 
 	player.remove_inventory_item(required_item_id)

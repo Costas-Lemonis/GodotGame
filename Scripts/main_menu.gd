@@ -1,3 +1,5 @@
+# MAIN MENU
+# Start screen. The button loads the game scene..
 extends Control
 
 
@@ -11,5 +13,6 @@ func _process(delta: float) -> void:
 	pass
 
 
+# Play button: start the game
 func _on_button_pressed() -> void:
 	get_tree().change_scene_to_file("res://Scenes/game.tscn")

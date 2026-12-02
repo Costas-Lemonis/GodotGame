@@ -1,3 +1,5 @@
+# OBJECTIVES UI
+# Shows the two goals (painting and statue) and marks them "DONE" when finished..
 extends CanvasLayer
 
 @onready var painting_label: Label = $Panel/VBoxContainer/PaintingObjective
@@ -8,10 +10,12 @@ var statue_completed = false
 
 
 func _ready() -> void:
+	# Group lets placement spots find this UI
 	add_to_group("objective_ui")
 	update_objectives()
 
 
+# Called by a placement spot when its item is placed
 func complete_objective(objective_id: String) -> void:
 
 	match objective_id:
@@ -24,6 +28,7 @@ func complete_objective(objective_id: String) -> void:
 	update_objectives()
 
 
+# Refreshes the label texts
 func update_objectives() -> void:
 
 	if painting_completed:
