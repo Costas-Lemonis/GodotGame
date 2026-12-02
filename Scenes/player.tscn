@@ -74,7 +74,7 @@ collision_mask = 2
 position = Vector2(-7.5, 0)
 scale = Vector2(0.9285714, 1)
 build_mode = 1
-polygon = PackedVector2Array(0, -15, 350, -90, 350, 90, 0, 15)
+polygon = PackedVector2Array(0, -15, 351.6154, -130.76924, 350, 90, 0, 15)
 
 [node name="InteractionUI" parent="." unique_id=282019083 instance=ExtResource("5_fkybt")]
 

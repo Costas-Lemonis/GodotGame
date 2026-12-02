@@ -1,12 +1,12 @@
 
 extends CharacterBody2D
 
-const SPEED = 200.0
+const SPEED = 250.0
 const JUMP_VELOCITY = -400.0
 
 # Battery settings
 const MAX_BATTERY = 100.0
-const BATTERY_DRAIN = 2.0
+const BATTERY_DRAIN = 1.0
 const BATTERY_RECHARGE_AMOUNT = 30.0
 
 var battery = MAX_BATTERY

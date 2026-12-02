@@ -288,6 +288,9 @@ position = Vector2(-623, -22)
 [node name="HidingSpot3" parent="Backgrounds/HideSpots" unique_id=2069668101 instance=ExtResource("11_o5yvi")]
 position = Vector2(26, 732)
 
+[node name="Generator" parent="Backgrounds" unique_id=588941290 instance=ExtResource("8_h4fw4")]
+position = Vector2(2054, 1525)
+
 [node name="Player" parent="." unique_id=611360004 instance=ExtResource("1_ebmjs")]
 position = Vector2(-1094, 756)
 scale = Vector2(1.3, 1.3)
@@ -297,12 +300,9 @@ position = Vector2(-9.999962, -260)
 zoom = Vector2(0.93, 0.93)
 position_smoothing_enabled = true
 
-[node name="Generator" parent="." unique_id=588941290 instance=ExtResource("8_h4fw4")]
-position = Vector2(2054, 1525)
-
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=824521310]
 scale = Vector2(5, 5)
-color = Color(0.07762889, 0.0776288, 0.07762881, 1)
+color = Color(0.10224319, 0.10224321, 0.10224321, 1)
 
 [node name="Enemies" type="Node2D" parent="." unique_id=1938670519]
 
@@ -340,9 +340,11 @@ scale = Vector2(1.8, 1.8)
 position = Vector2(5873.0005, 763)
 scale = Vector2(1.9, 1.9)
 
-[node name="Enemy3" parent="Enemies" unique_id=1579066803 instance=ExtResource("3_wrm1d")]
+[node name="Enemy3" parent="Enemies" unique_id=1579066803 node_paths=PackedStringArray("left_point", "right_point") instance=ExtResource("3_wrm1d")]
 position = Vector2(1958, 1540)
 scale = Vector2(1.5, 1.5)
+left_point = NodePath("../PatrolPoints/Enemy3/LeftPoint")
+right_point = NodePath("../PatrolPoints/Enemy3/RightPoint")
 
 [node name="Lights" type="Node2D" parent="." unique_id=1093290113]
 

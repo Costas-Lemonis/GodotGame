@@ -7,7 +7,7 @@ extends CharacterBody2D
 
 const PATROL_SPEED = 100.0
 const CHASE_SPEED = 150.0
-const RETREAT_SPEED = 170.0
+const RETREAT_SPEED = 225.0
 
 const DETECTION_RANGE = 1300.0
 const LOSE_RANGE = 700.0
