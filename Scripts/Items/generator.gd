@@ -8,6 +8,9 @@ var message_active = false   # prevents spamming the message
 
 @onready var status_label = $StatusLabel   # shows "FUSE REQUIRED" / "GENERATOR ACTIVATED"
 
+# Placement Sound
+@onready var pickup_sound: AudioStreamPlayer2D = $AudioStreamPlayer2D
+
 # Light flickering settings
 var flicker_timer = 0.0
 var flicker_interval = 0.08   # seconds between each flicker
@@ -72,7 +75,14 @@ func activate_generator() -> void:
 
 	status_label.text = "GENERATOR ACTIVATED"
 	status_label.show()
+	
+	# Play pickup sound
+	pickup_sound.play()
+# Complete Generator objective
+	var objective_ui = get_tree().get_first_node_in_group("objective_ui")
 
+	if objective_ui:
+		objective_ui.complete_objective("generator")
 	print("Generator Activated!")
 
 

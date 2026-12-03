@@ -1,9 +1,9 @@
 [gd_scene format=3 uid="uid://bjjy2aaj8lsru"]
 
-[ext_resource type="Script" uid="uid://c0qjmxyb2s6xq" path="res://Scripts/door.gd" id="1_w6aom"]
+[ext_resource type="Script" uid="uid://c0qjmxyb2s6xq" path="res://Scripts/Items/door.gd" id="1_w6aom"]
 [ext_resource type="Texture2D" uid="uid://bmuogrpuwpvq6" path="res://Sprites/door.png" id="2_p0e35"]
 [ext_resource type="FontFile" uid="uid://d3qav01aq3ru6" path="res://Font/LTRemark-Regular.otf" id="3_fahql"]
-[ext_resource type="AudioStream" uid="uid://c2ubluwtge8ke" path="res://Sounds/pickup.mp3" id="4_ab4ky"]
+[ext_resource type="AudioStream" uid="uid://qydyo60u4dvb" path="res://Sounds/door.mp3" id="4_ab4ky"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_snp7k"]
 size = Vector2(216, 371)

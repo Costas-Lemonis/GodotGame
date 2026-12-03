@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cd2lt5m86pca"]
 
-[ext_resource type="Script" uid="uid://bsa7n38eqr1lb" path="res://Scripts/object_id.gd" id="1_ut0wq"]
+[ext_resource type="Script" uid="uid://bsa7n38eqr1lb" path="res://Scripts/Items/object_id.gd" id="1_ut0wq"]
 [ext_resource type="Texture2D" uid="uid://cs4xbr8rwgmod" path="res://Sprites/key.png" id="2_brn0f"]
 [ext_resource type="AudioStream" uid="uid://c2ubluwtge8ke" path="res://Sounds/pickup.mp3" id="2_udxw8"]
 

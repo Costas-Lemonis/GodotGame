@@ -1,8 +1,9 @@
 [gd_scene format=3 uid="uid://f3bwd3tjj723"]
 
-[ext_resource type="Script" uid="uid://cro0vqriotmu4" path="res://Scripts/generator.gd" id="1_3lb5q"]
+[ext_resource type="Script" uid="uid://cro0vqriotmu4" path="res://Scripts/Items/generator.gd" id="1_3lb5q"]
 [ext_resource type="Texture2D" uid="uid://donfr4qfmuj41" path="res://Sprites/generator.png" id="2_8su6d"]
 [ext_resource type="FontFile" uid="uid://d3qav01aq3ru6" path="res://Font/LTRemark-Regular.otf" id="3_pyrd2"]
+[ext_resource type="AudioStream" uid="uid://8lvxpp7nmwmc" path="res://Sounds/generator.mp3" id="4_pkqr7"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hyhkd"]
 size = Vector2(597, 391)
@@ -46,3 +47,7 @@ theme_override_font_sizes/font_size = 24
 text = "Fuse requared"
 horizontal_alignment = 1
 vertical_alignment = 1
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=512993774]
+stream = ExtResource("4_pkqr7")
+bus = &"SFX"

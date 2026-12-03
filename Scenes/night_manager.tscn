@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://fcbsgc3ts6h0"]
 
-[ext_resource type="Script" uid="uid://boj0d3burpa4m" path="res://Scripts/night_manager.gd" id="1_0erk6"]
+[ext_resource type="Script" uid="uid://boj0d3burpa4m" path="res://Scripts/Mechanics/night_manager.gd" id="1_0erk6"]
 [ext_resource type="FontFile" uid="uid://4cutukr3jbq7" path="res://Font/LTRemark-Bold.otf" id="2_rvf0p"]
 [ext_resource type="FontFile" uid="uid://d3qav01aq3ru6" path="res://Font/LTRemark-Regular.otf" id="3_feijd"]
 

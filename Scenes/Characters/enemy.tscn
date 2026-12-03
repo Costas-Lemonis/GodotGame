@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bhkjv6eaqairx"]
 
-[ext_resource type="Script" uid="uid://66y2owqtf00w" path="res://Scripts/enemy.gd" id="1_1f0kj"]
+[ext_resource type="Script" uid="uid://66y2owqtf00w" path="res://Scripts/Mechanics/enemy.gd" id="1_1f0kj"]
 [ext_resource type="Texture2D" uid="uid://bk5ityq86mk7w" path="res://Sprites/statuechar.png" id="2_afpow"]
 [ext_resource type="AudioStream" uid="uid://bhpeyadyollql" path="res://Sounds/ghost.mp3" id="3_afpow"]
 

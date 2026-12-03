@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://jnot2nqjrm7w"]
 
-[ext_resource type="Script" uid="uid://dgd57841aong1" path="res://Scripts/hiding_spot.gd" id="1_ao2br"]
+[ext_resource type="Script" uid="uid://dgd57841aong1" path="res://Scripts/Mechanics/hiding_spot.gd" id="1_ao2br"]
 [ext_resource type="Texture2D" uid="uid://c1juivme6rx5s" path="res://Sprites/hide1.png" id="2_ku0ps"]
 [ext_resource type="AudioStream" uid="uid://c2ubluwtge8ke" path="res://Sounds/pickup.mp3" id="3_tprcw"]
 

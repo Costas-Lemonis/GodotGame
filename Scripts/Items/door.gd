@@ -14,6 +14,8 @@ var locked_message_active = false   # prevents spamming the "locked" message
 @onready var door_sprite = $Sprite2D
 @onready var locked_label = $LockedLabel   # "door is locked" text
 
+# Placement Sound
+@onready var pickup_sound: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 func _ready() -> void:
 	# Hide the locked message at start
@@ -31,6 +33,9 @@ func interact(player: Node2D) -> void:
 	# Player has the key -> use it, unlock, teleport
 	if player.has_key(required_key_id):
 		player.remove_inventory_item(required_key_id)
+		
+		#Play pickup sound
+		pickup_sound.play()
 		unlock_door()
 		teleport_player(player)
 	else:

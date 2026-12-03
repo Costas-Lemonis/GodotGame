@@ -6,7 +6,7 @@ extends Node
 # Emitted when the night ends
 signal night_completed
 
-@export var night_duration_seconds: float = 360.0   # real seconds for the whole night
+@export var night_duration_seconds: float = 200.0   # real seconds for the whole night
 @export var starting_hour: int = 0                  # in-game start time (0 = 12 AM)
 
 var time_remaining: float = 0.0

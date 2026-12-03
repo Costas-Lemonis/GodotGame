@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://dw0vg8l4bpxpv"]
 
-[ext_resource type="Script" uid="uid://cdlrdqj4yoinf" path="res://Scripts/intro_canvas.gd" id="1_t40ew"]
+[ext_resource type="Script" uid="uid://cdlrdqj4yoinf" path="res://Scripts/Mechanics/intro_canvas.gd" id="1_t40ew"]
 [ext_resource type="FontFile" uid="uid://4cutukr3jbq7" path="res://Font/LTRemark-Bold.otf" id="2_62r8p"]
 [ext_resource type="FontFile" uid="uid://d3qav01aq3ru6" path="res://Font/LTRemark-Regular.otf" id="3_nc7jp"]
 

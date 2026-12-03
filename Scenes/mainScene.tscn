@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ixbtogrfkvl"]
 
-[ext_resource type="Script" uid="uid://bx7ld4j4m4pg1" path="res://Scripts/main_menu.gd" id="1_2c717"]
+[ext_resource type="Script" uid="uid://bx7ld4j4m4pg1" path="res://Scripts/Mechanics/main_menu.gd" id="1_2c717"]
 [ext_resource type="FontFile" uid="uid://d3qav01aq3ru6" path="res://Font/LTRemark-Regular.otf" id="2_ly6xb"]
 
 [node name="MainMenu" type="Control" unique_id=1359036681]

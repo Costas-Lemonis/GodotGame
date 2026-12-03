@@ -6,10 +6,12 @@ extends Area2D
 
 func interact(player: Node2D) -> void:
 	# Save the key and put it in the inventory
+	# Play pickup sound
+	
+	pickup_sound.play()
+	
 	player.collect_key(key_id)
 	player.add_inventory_item(key_id)
-	# Play pickup sound
-	pickup_sound.play()
 
 	# Wait until sound finishes before removing object
 	#await pickup_sound.finished

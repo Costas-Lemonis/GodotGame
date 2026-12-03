@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cpqn7gionikl7"]
 
-[ext_resource type="Script" uid="uid://cg5ido1v8a6xy" path="res://Scripts/pause_scene.gd" id="1_aruoc"]
+[ext_resource type="Script" uid="uid://cg5ido1v8a6xy" path="res://Scripts/Mechanics/pause_scene.gd" id="1_aruoc"]
 [ext_resource type="FontFile" uid="uid://d3qav01aq3ru6" path="res://Font/LTRemark-Regular.otf" id="2_mnpdu"]
 
 [node name="PauseMenu" type="CanvasLayer" unique_id=1238119374]

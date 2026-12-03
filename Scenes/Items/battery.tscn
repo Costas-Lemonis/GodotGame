@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://bxvrk7sywmxs0"]
 
-[ext_resource type="Script" uid="uid://qnx02s1bopt1" path="res://Scripts/battery.gd" id="1_23u8t"]
+[ext_resource type="Script" uid="uid://qnx02s1bopt1" path="res://Scripts/Items/battery.gd" id="1_23u8t"]
 [ext_resource type="Texture2D" uid="uid://dj65ksjy08sto" path="res://Sprites/battery.png" id="2_23u8t"]
 [ext_resource type="AudioStream" uid="uid://c2ubluwtge8ke" path="res://Sounds/pickup.mp3" id="3_l2pcn"]
 

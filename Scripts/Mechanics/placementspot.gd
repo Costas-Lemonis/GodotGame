@@ -11,6 +11,8 @@ var is_completed = false
 # The "restored" picture, hidden until the item is placed
 @onready var restored_sprite: Sprite2D = $Sprite2D
 
+# Placement Sound
+@onready var pickup_sound: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 func _ready() -> void:
 	restored_sprite.hide()
@@ -42,5 +44,7 @@ func place_object(player: Node2D) -> void:
 
 	if objective_ui:
 		objective_ui.complete_objective(required_item_id)
-
+	
+	# Play pickup sound
+	pickup_sound.play()
 	print(required_item_id, " successfully placed!")

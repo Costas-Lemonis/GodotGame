@@ -4,9 +4,11 @@ extends CanvasLayer
 
 @onready var painting_label: Label = $Panel/VBoxContainer/PaintingObjective
 @onready var statue_label: Label = $Panel/VBoxContainer/StatueObjective
+@onready var generator_label: Label = $Panel/VBoxContainer/GeneratorObjective
 
 var painting_completed = false
 var statue_completed = false
+var generator_completed = false
 
 
 func _ready() -> void:
@@ -24,7 +26,9 @@ func complete_objective(objective_id: String) -> void:
 
 		"statue":
 			statue_completed = true
-
+			
+		"generator":
+			generator_completed = true
 	update_objectives()
 
 
@@ -40,6 +44,11 @@ func update_objectives() -> void:
 		statue_label.text = "Restore the Statue - DONE"
 	else:
 		statue_label.text = "Restore the Statue"
+	
+	if generator_completed:
+		generator_label.text = "Activate the Generator - DONE"
+	else:
+		generator_label.text = "Activate the Generator"	
 
-	if painting_completed and statue_completed:
+	if painting_completed and statue_completed and generator_completed:
 		print("ALL OBJECTIVES COMPLETED!")
