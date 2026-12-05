@@ -465,7 +465,7 @@ position = Vector2(2800, -125)
 key_id = "key_basement"
 
 [node name="Key_2Floor" parent="InteractiveObjects" unique_id=392704836 instance=ExtResource("7_v158k")]
-position = Vector2(-473, 573)
+position = Vector2(-470, 595)
 key_id = "key_2floor"
 
 [node name="Fuse" parent="InteractiveObjects" unique_id=98969771 instance=ExtResource("9_ldgsr")]
@@ -473,6 +473,7 @@ position = Vector2(6935, 633)
 
 [node name="Battery2" parent="InteractiveObjects" unique_id=305544377 instance=ExtResource("4_3dryh")]
 position = Vector2(-1243, -144)
+rotation = 1.558479
 
 [node name="Forgrounds" type="Node2D" parent="." unique_id=1394450087]
 

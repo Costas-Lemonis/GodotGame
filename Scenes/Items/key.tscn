@@ -8,6 +8,7 @@
 size = Vector2(132, 52)
 
 [node name="Key" type="Area2D" unique_id=1172855448 groups=["interactables"]]
+scale = Vector2(0.5, 0.5)
 collision_layer = 4
 script = ExtResource("1_ut0wq")
 
