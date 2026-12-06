@@ -19,6 +19,9 @@ func _input(event: InputEvent) -> void:
 			# (Hide the intro)
 			hide()
 
+			# Stop listening for input after the intro
+			set_process_input(false)
+
 			# Ξεκινάει το παιχνίδι
 			# (Start the game)
 			get_tree().paused = false

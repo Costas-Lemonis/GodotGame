@@ -302,7 +302,7 @@ position_smoothing_enabled = true
 
 [node name="CanvasModulate" type="CanvasModulate" parent="." unique_id=824521310]
 scale = Vector2(5, 5)
-color = Color(0.10224319, 0.10224321, 0.10224321, 1)
+color = Color(0.07444575, 0.07444572, 0.07444573, 1)
 
 [node name="Enemies" type="Node2D" parent="." unique_id=1938670519]
 
